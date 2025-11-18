@@ -1,0 +1,4 @@
+cache:
+  type: caffeine
+  size: 10000
+  expire: 60
