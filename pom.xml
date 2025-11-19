@@ -23,7 +23,6 @@
         <spring.boot.version>3.3.3</spring.boot.version>
         <lombok.version>1.18.30</lombok.version>
         <caffeine.version>3.1.8</caffeine.version>
-        <lettuce.version>6.2.8</lettuce.version>
     </properties>
 
     <dependencyManagement>
@@ -31,6 +30,12 @@
             <dependency>
                 <groupId>io.github.han.dev</groupId>
                 <artifactId>rate-limiter-core</artifactId>
+                <version>1.0-SNAPSHOT</version>
+            </dependency>
+
+            <dependency>
+                <groupId>io.github.han.dev</groupId>
+                <artifactId>rate-limiter-starter</artifactId>
                 <version>1.0-SNAPSHOT</version>
             </dependency>
 
@@ -63,11 +68,6 @@
                 <version>${spring.boot.version}</version>
             </dependency>
 
-            <dependency>
-                <groupId>io.lettuce</groupId>
-                <artifactId>lettuce-core</artifactId>
-                <version>${lettuce.version}</version>
-            </dependency>
         </dependencies>
 
 
